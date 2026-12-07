@@ -1,106 +1,27 @@
-# Elastic Taylor–Culick Retraction  
-### Dynamics of Elastic Liquid Film Retraction
+# Viscoelastic Film Retraction Taylor Culick Dynamics Oldroyd B Singularity and FENE P Regularization
 
-This repository contains a numerical and physical study of the **Taylor–Culick retraction phenomenon** in elastic or viscoelastic liquid films.
+## Contents
 
-The project focuses on understanding the physics governing the rapid retraction of thin liquid films after rupture, with particular attention to the role of elasticity and surface tension.
+- `retraction-viscoelastique-oldroyd-b.pdf` — paper (French): Rétraction capillaire d’un film viscoélastique : loi de Taylor–Culick, la singularité exacte d’Oldroyd-B à Wi = 1/2, et pourquoi ce modèle ne peut pas décrire l’expérience
+- `visco.py` — code reproducing the computations and figures of the paper
 
----
+## Running
 
-## Scientific Context
+Requires Python 3 with NumPy, SciPy and Matplotlib.
 
-The Taylor–Culick velocity describes the characteristic speed at which a thin liquid film retracts after being punctured.
+```bash
+python visco.py
+```
 
-This phenomenon is fundamental in:
+Figures and data are written to `./output/`.
 
-- fluid mechanics
-- multiphase flow
-- thin film dynamics
-- surface tension driven flows
-- viscoelastic fluid physics
-- instability and rupture mechanics
+## Status
 
-Understanding film retraction dynamics is essential in:
+This repository is being revised: an English version of the paper, convergence studies and extended
+numerical verification are in preparation.
 
-- coating processes
-- spray formation
-- droplet generation
-- industrial fluid systems
-- material science
-- microfluidics
+## License
 
----
+Code: MIT (see `LICENSE`). Paper: © Koussay Mansouri.
 
-## Physical Problem
-
-When a thin liquid film ruptures, surface tension forces cause the film edge to retract rapidly.
-
-The classical Taylor–Culick velocity is given by:
-
-V = sqrt( 2 σ / (ρ h) )
-
-Where:
-
-σ — surface tension  
-ρ — fluid density  
-h — film thickness  
-
-This project extends the classical framework to include:
-
-- elastic effects
-- viscoelastic behavior
-- dynamic film response
-- non-Newtonian properties
-
----
-
-## Objectives
-
-The main objectives of this project are:
-
-- model thin film retraction dynamics
-- analyze the Taylor–Culick velocity
-- investigate elastic effects on film rupture
-- simulate interface motion
-- study stability and energy balance
-- support physical understanding through numerical simulation
-
----
-
-## Core Physics
-
-The model involves:
-
-- surface tension forces
-- inertia
-- elasticity
-- momentum conservation
-- interface dynamics
-- energy balance
-
----
-
-## Repository Structure
-
-```text
-elastic-taylor-culick-retraction/
-
-README.md
-
-src/
-    film_model.py
-    retraction_solver.py
-    interface_dynamics.py
-
-examples/
-    basic_retraction_simulation.py
-    parameter_study.py
-
-results/
-    retraction_velocity_plot.png
-    film_profile_evolution.png
-
-docs/
-    physical_model.md
-    governing_equations.md
-    assumptions.md
+Author: Koussay Mansouri (ORCID 0009-0001-1723-3324)

@@ -14,6 +14,8 @@ from scipy.integrate import solve_ivp
 from scipy.optimize import brentq
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import os
+os.makedirs("output", exist_ok=True)  # figures and data are written here
 
 # ==================================================================== (A)
 print("="*74)
@@ -190,5 +192,5 @@ for Wi2,c in zip([0.3,0.45,0.6,1.0],[C1,C3,C2,"#7a5aa8"]):
     axs[1].semilogy(t3/lam,s.sol(t3)[0],color=c,lw=1.5,label=rf"$\mathrm{{Wi}}={Wi2}$")
 axs[1].set_xlabel(r"$t/\lambda$"); axs[1].set_ylabel(r"$A_{xx}$")
 axs[1].legend(fontsize=8); axs[1].set_title(r"transitoire : borne si $\mathrm{Wi}<1/2$",fontsize=9.5)
-fig.savefig("/home/claude/v_oldroyd.pdf")
+fig.savefig("output/v_oldroyd.pdf")
 print("\nfigure ecrite.")
